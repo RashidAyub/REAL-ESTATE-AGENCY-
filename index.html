@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurelia Estates | Luxury Architectural Real Estate &amp; Private Advisory</title>
+  <meta name="description" content="Aurelia Estates curates extraordinary architectural residences, coastal villas, skyline penthouses, and institutional commercial landmarks worldwide.">
+  <meta name="keywords" content="luxury real estate, architectural villas, penthouse apartments, private property advisory, real estate investment">
+  <meta name="theme-color" content="#171916">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aurelia Estates | Discover Spaces. Experience Living.">
+  <meta property="og:description" content="Explore exceptional properties, discover extraordinary architecture, and find a place that feels like home.">
+  <meta property="og:image" content="assets/images/hero-villa.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/brand-mark.svg">
+
+  <!-- Google Fonts: Cormorant Garamond & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Lenis Recommended Stylesheet -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.29/dist/lenis.css">
+
+  <!-- Core Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =======================================================================
+       SECTION 01 — NAVIGATION BAR
+       ======================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Aurelia Estates Home">
+        <img src="assets/icons/brand-mark.svg" alt="" width="36" height="36" class="brand-logo__icon">
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">Aurelia</span>
+          <span class="brand-logo__sub">Estates</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#properties" class="nav-link">Properties</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="favorites-pill" id="favorites-trigger" aria-label="View saved favorite properties">
+          <i class="fa-regular fa-heart" aria-hidden="true"></i>
+          <span class="favorites-pill__count" id="favorites-count">0</span>
+        </button>
+        <a href="#properties" class="btn btn--gold nav-cta">Explore Properties</a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Animated Mobile Menu Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer__backdrop" id="mobile-drawer-backdrop"></div>
+      <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+        <div class="mobile-drawer__header">
+          <span class="brand-logo__name">Aurelia Estates</span>
+          <button type="button" class="mobile-drawer__close" id="mobile-drawer-close" aria-label="Close navigation menu">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+          <li><a href="#properties" class="mobile-nav-link">Properties</a></li>
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#services" class="mobile-nav-link">Services</a></li>
+          <li><a href="#testimonials" class="mobile-nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-drawer__footer">
+          <a href="#properties" class="btn btn--gold btn--full mobile-cta">Explore Properties</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         SECTION 02 — HERO SECTION
+         ===================================================================== -->
+    <section class="hero" id="hero" aria-label="Featured Architectural Residences">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="assets/images/hero-villa.jpg"
+          alt="Twilight architectural glass villa with illuminated infinity pool"
+          class="hero__bg-img"
+        >
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__eyebrow gs-hero-reveal">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span>International Architectural Real Estate</span>
+        </div>
+
+        <h1 class="hero__title">
+          <span class="text-mask"><span class="gs-hero-line">Discover Spaces.</span></span>
+          <span class="text-mask"><span class="gs-hero-line">Experience <em>Living.</em></span></span>
+        </h1>
+
+        <p class="hero__subtitle gs-hero-reveal">
+          Explore exceptional properties, discover extraordinary architecture, and find a place that feels like home.
+        </p>
+
+        <div class="hero__actions gs-hero-reveal">
+          <a href="#properties" class="btn btn--gold">
+            <span>Explore Residences</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+          <a href="#contact" class="btn btn--outline-light">
+            <span>Private Consultation</span>
+          </a>
+        </div>
+
+        <!-- Elegant Property Search Interface -->
+        <form class="hero-search gs-hero-reveal" id="hero-search-form" aria-label="Search Properties">
+          <div class="hero-search__field">
+            <label for="search-location" class="hero-search__label">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              Location
+            </label>
+            <select id="search-location" name="location" class="hero-search__input">
+              <option value="all">All Destinations</option>
+              <option value="Côte d'Azur">Côte d'Azur, France</option>
+              <option value="Tuscany">Tuscany, Italy</option>
+              <option value="New York">New York, USA</option>
+              <option value="London">London, UK</option>
+              <option value="Arizona">Paradise Valley, USA</option>
+              <option value="Zürich">Zürich, Switzerland</option>
+              <option value="Montreal">Montreal, Canada</option>
+            </select>
+          </div>
+
+          <div class="hero-search__divider" aria-hidden="true"></div>
+
+          <div class="hero-search__field">
+            <label for="search-type" class="hero-search__label">
+              <i class="fa-solid fa-building" aria-hidden="true"></i>
+              Property Type
+            </label>
+            <select id="search-type" name="type" class="hero-search__input">
+              <option value="all">All Categories</option>
+              <option value="Villas">Villas</option>
+              <option value="Apartments">Apartments</option>
+              <option value="Houses">Houses</option>
+              <option value="Commercial">Commercial</option>
+            </select>
+          </div>
+
+          <div class="hero-search__divider" aria-hidden="true"></div>
+
+          <div class="hero-search__field">
+            <label for="search-price" class="hero-search__label">
+              <i class="fa-solid fa-tag" aria-hidden="true"></i>
+              Price Range
+            </label>
+            <select id="search-price" name="price" class="hero-search__input">
+              <option value="all">Any Investment</option>
+              <option value="under-5m">Up to $5M</option>
+              <option value="5m-10m">$5M – $10M</option>
+              <option value="over-10m">$10M+</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn--gold hero-search__submit">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <span>Search Properties</span>
+          </button>
+        </form>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Agency section">
+        <span class="scroll-indicator__text">Scroll</span>
+        <span class="scroll-indicator__track" aria-hidden="true">
+          <span class="scroll-indicator__thumb"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03 — ABOUT AGENCY
+         ===================================================================== -->
+    <section class="section section--light about" id="about">
+      <div class="container about__grid">
+        <div class="about__media-wrap">
+          <div class="reveal-image-box gs-clip-reveal">
+            <img
+              src="assets/images/about-architecture.jpg"
+              alt="Sunlit honed travertine architectural salon opening onto a cypress courtyard"
+              class="about__img"
+              loading="lazy"
+            >
+          </div>
+          <div class="about__experience-badge gs-fade-up">
+            <span class="about__experience-num">15+</span>
+            <span class="about__experience-label">Years of Architectural Curation</span>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <span class="section-eyebrow gs-fade-up">About Aurelia Estates</span>
+          <h2 class="section-title section-title--dark gs-fade-up">Redefining the Art of Living.</h2>
+          <p class="about__lead gs-fade-up">
+            Founded on the conviction that extraordinary architecture elevates daily life, Aurelia Estates connects discerning buyers, collectors, and institutional investors with landmark properties across global capitals and coastal enclaves.
+          </p>
+
+          <div class="about__pillars">
+            <article class="about-pillar gs-fade-up">
+              <h3 class="about-pillar__title">Our Mission</h3>
+              <p class="about-pillar__text">
+                To deliver discreet, research-driven representation for architecturally significant residences and trophy assets, balancing aesthetic discernment with rigorous valuation.
+              </p>
+            </article>
+            <article class="about-pillar gs-fade-up">
+              <h3 class="about-pillar__title">Our Vision</h3>
+              <p class="about-pillar__text">
+                To set the global benchmark for bespoke real estate advisory—where every acquisition is guided by architectural provenance, sustainability, and enduring generational value.
+              </p>
+            </article>
+          </div>
+
+          <div class="about__actions gs-fade-up">
+            <button type="button" class="btn btn--dark" id="about-learn-more">
+              <span>Learn More</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+            <a href="#services" class="btn btn--outline-dark">Our Advisory Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04 — FEATURED PROPERTIES
+         ===================================================================== -->
+    <section class="section section--dark properties" id="properties">
+      <div class="container">
+        <div class="section-header properties__header">
+          <div>
+            <span class="section-eyebrow gs-fade-up">Curated Portfolio</span>
+            <h2 class="section-title gs-fade-up">Featured Properties</h2>
+          </div>
+
+          <div class="property-filters gs-fade-up" role="tablist" aria-label="Filter properties by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Properties</button>
+            <button type="button" class="filter-btn" data-filter="Apartments" role="tab" aria-selected="false">Apartments</button>
+            <button type="button" class="filter-btn" data-filter="Villas" role="tab" aria-selected="false">Villas</button>
+            <button type="button" class="filter-btn" data-filter="Houses" role="tab" aria-selected="false">Houses</button>
+            <button type="button" class="filter-btn" data-filter="Commercial" role="tab" aria-selected="false">Commercial</button>
+          </div>
+        </div>
+
+        <div class="properties-status" id="properties-status" aria-live="polite">
+          <span id="properties-count-text">Showing all 8 curated properties</span>
+          <button type="button" class="properties-reset-btn hidden" id="properties-reset-btn">
+            <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+            Reset Filters
+          </button>
+        </div>
+
+        <div class="properties-grid" id="properties-grid">
+          <!-- Property 1: Villa -->
+          <article class="property-card gs-property-card" data-id="villa-azurea" data-category="Villas" data-location="Côte d'Azur" data-price="12500000">
+            <div class="property-card__media">
+              <img src="assets/images/prop-villa-1.jpg" alt="Villa Azurea coastal infinity pool pavilion in Côte d'Azur" class="property-card__img" loading="lazy">
+              <span class="property-card__badge">Villas</span>
+              <button type="button" class="favorite-btn" data-favorite="villa-azurea" aria-label="Save Villa Azurea to favorites" aria-pressed="false">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__meta">
+                <span class="property-card__location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Côte d'Azur, France</span>
+                <span class="property-card__price">$12,500,000</span>
+              </div>
+              <h3 class="property-card__title">Villa Azurea Pavilion</h3>
+              <ul class="property-card__specs">
+                <li><i class="fa-solid fa-bed" aria-hidden="true"></i> 6 Beds</li>
+                <li><i class="fa-solid fa-bath" aria-hidden="true"></i> 7 Baths</li>
+                <li><i class="fa-solid fa-vector-square" aria-hidden="true"></i> 8,400 sq ft</li>
+              </ul>
+              <button type="button" class="btn btn--outline-gold btn--full view-details-btn" data-property="villa-azurea">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Property 2: Apartment -->
+          <article class="property-card gs-property-card" data-id="belgravia-penthouse" data-category="Apartments" data-location="London" data-price="9800000">
+            <div class="property-card__media">
+              <img src="assets/images/prop-apt-2.jpg" alt="Belgravia Sky Penthouse overlooking the London skyline at dusk" class="property-card__img" loading="lazy">
+              <span class="property-card__badge">Apartments</span>
+              <button type="button" class="favorite-btn" data-favorite="belgravia-penthouse" aria-label="Save Belgravia Sky Penthouse to favorites" aria-pressed="false">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__meta">
+                <span class="property-card__location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Knightsbridge, London</span>
+                <span class="property-card__price">$9,800,000</span>
+              </div>
+              <h3 class="property-card__title">Belgravia Sky Penthouse</h3>
+              <ul class="property-card__specs">
+                <li><i class="fa-solid fa-bed" aria-hidden="true"></i> 4 Beds</li>
+                <li><i class="fa-solid fa-bath" aria-hidden="true"></i> 4.5 Baths</li>
+                <li><i class="fa-solid fa-vector-square" aria-hidden="true"></i> 4,650 sq ft</li>
+              </ul>
+              <button type="button" class="btn btn--outline-gold btn--full view-details-btn" data-property="belgravia-penthouse">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Property 3: House -->
+          <article class="property-card gs-property-card" data-id="casa-solis" data-category="Houses" data-location="Arizona" data-price="7450000">
+            <div class="property-card__media">
+              <img src="assets/images/prop-house-1.jpg" alt="Casa Solis modern limestone and glass residence at twilight" class="property-card__img" loading="lazy">
+              <span class="property-card__badge">Houses</span>
+              <button type="button" class="favorite-btn" data-favorite="casa-solis" aria-label="Save Casa Solis Residence to favorites" aria-pressed="false">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__meta">
+                <span class="property-card__location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Paradise Valley, Arizona</span>
+                <span class="property-card__price">$7,450,000</span>
+              </div>
+              <h3 class="property-card__title">Casa Solis Limestone House</h3>
+              <ul class="property-card__specs">
+                <li><i class="fa-solid fa-bed" aria-hidden="true"></i> 5 Beds</li>
+                <li><i class="fa-solid fa-bath" aria-hidden="true"></i> 6 Baths</li>
+                <li><i class="fa-solid fa-vector-square" aria-hidden="true"></i> 6,900 sq ft</li>
+              </ul>
+              <button type="button" class="btn btn--outline-gold btn--full view-details-btn" data-property="casa-solis">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Property 4: Villa -->
+          <article class="property-card gs-property-card" data-id="villa-pietra-serena" data-category="Villas" data-location="Tuscany" data-price="6200000">
+            <div class="property-card__media">
+              <img src="assets/images/prop-villa-2.jpg" alt="Villa Pietra Serena historic stone villa with private pool in Tuscany" class="property-card__img" loading="lazy">
+              <span class="property-card__badge">Villas</span>
+              <button type="button" class="favorite-btn" data-favorite="villa-pietra-serena" aria-label="Save Villa Pietra Serena to favorites" aria-pressed="false">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__meta">
+                <span class="property-card__location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Val d'Orcia, Tuscany</span>
+                <span class="property-card__price">$6,200,000</span>
+              </div>
+              <h3 class="property-card__title">Villa Pietra Serena</h3>
+              <ul class="property-card__specs">
+                <li><i class="fa-solid fa-bed" aria-hidden="true"></i> 6 Beds</li>
+                <li><i class="fa-solid fa-bath" aria-hidden="true"></i> 5 Baths</li>
+                <li><i class="fa-solid fa-vector-square" aria-hidden="true"></i> 7,200 sq ft</li>
+              </ul>
+              <button type="button" class="btn btn--outline-gold btn--full view-details-btn" data-property="villa-pietra-serena">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Property 5: Apartment -->
+          <article class="property-card gs-property-card" data-id="astor-residence" data-category="Apartments" data-location="New York" data-price="4650000">
+            <div class="property-card__media">
+              <img src="assets/images/prop-apt-1.jpg" alt="The Astor Residence sunlit luxury apartment interior in Manhattan" class="property-card__img" loading="lazy">
+              <span class="property-card__badge">Apartments</span>
+              <button type="button" class="favorite-btn" data-favorite="astor-residence" aria-label="Save The Astor Residence to favorites" aria-pressed="false">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__meta">
+                <span class="property-card__location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Upper East Side, New York</span>
+                <span class="property-card__price">$4,650,000</span>
+              </div>
+              <h3 class="property-card__title">The Astor Gallery Residence</h3>
+              <ul class="property-card__specs">
+                <li><i class="fa-solid fa-bed" aria-hidden="true"></i> 3 Beds</li>
+                <li><i class="fa-solid fa-bath" aria-hidden="true"></i> 3.5 Baths</li>
+                <li><i class="fa-solid fa-vector-square" aria-hidden="true"></i> 3,150 sq ft</li>
+              </ul>
+              <button type="button" class="btn btn--outline-gold btn--full view-details-btn" data-property="astor-residence">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Property 6: House -->
+          <article class="property-card gs-property-card" data-id="chelsea-townhouse" data-category="Houses" data-location="London" data-price="4200000">
+            <div class="property-card__media">
+              <img src="assets/images/prop-house-2.jpg" alt="Chelsea Heritage Townhouse bespoke drawing room with coffered ceiling" class="property-card__img" loading="lazy">
+              <span class="property-card__badge">Houses</span>
+              <button type="button" class="favorite-btn" data-favorite="chelsea-townhouse" aria-label="Save Chelsea Heritage Townhouse to favorites" aria-pressed="false">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__meta">
+                <span class="property-card__location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Chelsea, London</span>
+                <span class="property-card__price">$4,200,000</span>
+              </div>
+              <h3 class="property-card__title">Chelsea Heritage Townhouse</h3>
+              <ul class="property-card__specs">
+                <li><i class="fa-solid fa-bed" aria-hidden="true"></i> 4 Beds</li>
+                <li><i class="fa-solid fa-bath" aria-hidden="true"></i> 4 Baths</li>
+                <li><i class="fa-solid fa-vector-square" aria-hidden="true"></i> 4,100 sq ft</li>
+              </ul>
+              <button type="button" class="btn btn--outline-gold btn--full view-details-btn" data-property="chelsea-townhouse">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Property 7: Commercial -->
+          <article class="property-card gs-property-card" data-id="helios-atrium" data-category="Commercial" data-location="Zürich" data-price="18500000">
+            <div class="property-card__media">
+              <img src="assets/images/prop-comm-1.jpg" alt="Helios Glass Atrium contemporary commercial flagship in Zürich" class="property-card__img" loading="lazy">
+              <span class="property-card__badge">Commercial</span>
+              <button type="button" class="favorite-btn" data-favorite="helios-atrium" aria-label="Save Helios Glass Atrium to favorites" aria-pressed="false">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__meta">
+                <span class="property-card__location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Bahnhofstrasse, Zürich</span>
+                <span class="property-card__price">$18,500,000</span>
+              </div>
+              <h3 class="property-card__title">Helios Diagrid Flagship</h3>
+              <ul class="property-card__specs">
+                <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i> 5 Floors</li>
+                <li><i class="fa-solid fa-restroom" aria-hidden="true"></i> 10 Baths</li>
+                <li><i class="fa-solid fa-vector-square" aria-hidden="true"></i> 22,000 sq ft</li>
+              </ul>
+              <button type="button" class="btn btn--outline-gold btn--full view-details-btn" data-property="helios-atrium">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Property 8: Commercial -->
+          <article class="property-card gs-property-card" data-id="monolith-plaza" data-category="Commercial" data-location="Montreal" data-price="11200000">
+            <div class="property-card__media">
+              <img src="assets/images/prop-comm-2.jpg" alt="Monolith Cultural Plaza modernist mixed-use architecture in Montreal" class="property-card__img" loading="lazy">
+              <span class="property-card__badge">Commercial</span>
+              <button type="button" class="favorite-btn" data-favorite="monolith-plaza" aria-label="Save Monolith Cultural Plaza to favorites" aria-pressed="false">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="property-card__body">
+              <div class="property-card__meta">
+                <span class="property-card__location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Old Port, Montreal</span>
+                <span class="property-card__price">$11,200,000</span>
+              </div>
+              <h3 class="property-card__title">Monolith Mixed-Use Gallery</h3>
+              <ul class="property-card__specs">
+                <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i> 8 Suites</li>
+                <li><i class="fa-solid fa-restroom" aria-hidden="true"></i> 8 Baths</li>
+                <li><i class="fa-solid fa-vector-square" aria-hidden="true"></i> 16,400 sq ft</li>
+              </ul>
+              <button type="button" class="btn btn--outline-gold btn--full view-details-btn" data-property="monolith-plaza">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="properties-empty hidden" id="properties-empty">
+          <i class="fa-regular fa-compass" aria-hidden="true"></i>
+          <h3>No matching residences found</h3>
+          <p>Adjust your destination, property category, or price threshold to view more listings.</p>
+          <button type="button" class="btn btn--gold" id="empty-reset-btn">Show All Properties</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05 — SERVICES
+         ===================================================================== -->
+    <section class="section section--light services" id="services">
+      <div class="container">
+        <div class="section-header section-header--centered">
+          <span class="section-eyebrow gs-fade-up">Bespoke Capabilities</span>
+          <h2 class="section-title section-title--dark gs-fade-up">Comprehensive Real Estate Services</h2>
+          <p class="section-subtitle section-subtitle--dark gs-fade-up">
+            Tailored counsel across every stage of acquisition, stewardship, valuation, and portfolio expansion.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card gs-service-card">
+            <div class="service-card__icon"><i class="fa-solid fa-crown" aria-hidden="true"></i></div>
+            <h3 class="service-card__title">Luxury Property Sales</h3>
+            <p class="service-card__text">
+              Discreet off-market placements and global architectural marketing crafted to maximize the value of iconic residences.
+            </p>
+          </article>
+
+          <article class="service-card gs-service-card">
+            <div class="service-card__icon"><i class="fa-solid fa-key" aria-hidden="true"></i></div>
+            <h3 class="service-card__title">Property Management</h3>
+            <p class="service-card__text">
+              White-glove estate stewardship, preventative engineering maintenance, and dedicated private concierge oversight.
+            </p>
+          </article>
+
+          <article class="service-card gs-service-card">
+            <div class="service-card__icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+            <h3 class="service-card__title">Real Estate Investment</h3>
+            <p class="service-card__text">
+              Cross-border portfolio strategy, yield forecasting, and prime commercial or residential development sourcing.
+            </p>
+          </article>
+
+          <article class="service-card gs-service-card">
+            <div class="service-card__icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div>
+            <h3 class="service-card__title">Property Valuation</h3>
+            <p class="service-card__text">
+              Rigorous architectural appraisals grounded in comparable private sales, replacement cost, and micro-market demand.
+            </p>
+          </article>
+
+          <article class="service-card gs-service-card">
+            <div class="service-card__icon"><i class="fa-solid fa-house-user" aria-hidden="true"></i></div>
+            <h3 class="service-card__title">Rental Services</h3>
+            <p class="service-card__text">
+              Curated seasonal villas and long-term executive residences vetted for privacy, design pedigree, and seamless leasing.
+            </p>
+          </article>
+
+          <article class="service-card gs-service-card">
+            <div class="service-card__icon"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></div>
+            <h3 class="service-card__title">Property Consultation</h3>
+            <p class="service-card__text">
+              One-on-one advisory covering architectural feasibility, zoning diligence, renovation planning, and legal coordination.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 — STATISTICS COUNTER
+         ===================================================================== -->
+    <section class="stats-band" id="stats" aria-label="Agency Milestones">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-item__value">
+            <span class="stat-counter" data-target="500">0</span><span class="stat-item__plus">+</span>
+          </div>
+          <p class="stat-item__label">Properties Sold</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__value">
+            <span class="stat-counter" data-target="350">0</span><span class="stat-item__plus">+</span>
+          </div>
+          <p class="stat-item__label">Happy Clients</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__value">
+            <span class="stat-counter" data-target="15">0</span><span class="stat-item__plus">+</span>
+          </div>
+          <p class="stat-item__label">Years Experience</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__value">
+            <span class="stat-counter" data-target="25">0</span><span class="stat-item__plus">+</span>
+          </div>
+          <p class="stat-item__label">Expert Agents</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07 — WHY CHOOSE US
+         ===================================================================== -->
+    <section class="section section--beige why-us" id="why-us">
+      <div class="container why-us__grid">
+        <div class="why-us__content">
+          <span class="section-eyebrow gs-fade-up">The Aurelia Difference</span>
+          <h2 class="section-title section-title--dark gs-fade-up">Your Property Journey, Our Expertise.</h2>
+          <p class="why-us__intro gs-fade-up">
+            Every transaction demands discretion, precision, and architectural literacy. Our advisors bring institutional discipline to deeply personal acquisitions.
+          </p>
+
+          <div class="why-us__list">
+            <div class="why-feature gs-fade-up">
+              <span class="why-feature__num">01</span>
+              <div>
+                <h3 class="why-feature__title">Trusted Professionals</h3>
+                <p class="why-feature__text">Senior advisors with decades of experience across international residential and commercial mandates.</p>
+              </div>
+            </div>
+
+            <div class="why-feature gs-fade-up">
+              <span class="why-feature__num">02</span>
+              <div>
+                <h3 class="why-feature__title">Exclusive Listings</h3>
+                <p class="why-feature__text">Direct access to private pocket listings and architect-designed homes never published on public portals.</p>
+              </div>
+            </div>
+
+            <div class="why-feature gs-fade-up">
+              <span class="why-feature__num">03</span>
+              <div>
+                <h3 class="why-feature__title">Transparent Transactions</h3>
+                <p class="why-feature__text">Clear valuation benchmarks, thorough due diligence, and aligned representation at every negotiation table.</p>
+              </div>
+            </div>
+
+            <div class="why-feature gs-fade-up">
+              <span class="why-feature__num">04</span>
+              <div>
+                <h3 class="why-feature__title">Personalized Services</h3>
+                <p class="why-feature__text">Private aviation transfers, bilingual legal introductions, and bespoke relocation coordination.</p>
+              </div>
+            </div>
+
+            <div class="why-feature gs-fade-up">
+              <span class="why-feature__num">05</span>
+              <div>
+                <h3 class="why-feature__title">Market Expertise</h3>
+                <p class="why-feature__text">Granular insight into neighborhood supply, architectural heritage protections, and tax-efficient structures.</p>
+              </div>
+            </div>
+
+            <div class="why-feature gs-fade-up">
+              <span class="why-feature__num">06</span>
+              <div>
+                <h3 class="why-feature__title">Dedicated Support</h3>
+                <p class="why-feature__text">Single-point concierge continuity from initial briefing through closing and ongoing estate stewardship.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-us__media">
+          <div class="reveal-image-box gs-clip-reveal">
+            <img
+              src="assets/images/why-architecture.jpg"
+              alt="Cantilevered dark architectural roofline illuminated warmly at dusk"
+              class="why-us__img"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 08 — FEATURED PROPERTY SHOWCASE
+         ===================================================================== -->
+    <section class="showcase" id="showcase" aria-label="Flagship Featured Estate">
+      <div class="showcase__media">
+        <img
+          src="assets/images/showcase-estate.jpg"
+          alt="Villa Thalassa oceanfront cliffside infinity pool overlooking coastal mountains"
+          class="showcase__img"
+          loading="lazy"
+        >
+        <div class="showcase__overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container showcase__container">
+        <div class="showcase__card gs-fade-up">
+          <span class="section-eyebrow">Signature Estate Showcase</span>
+          <h2 class="showcase__title">Villa Thalassa Cliffside</h2>
+          <p class="showcase__location">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            Amalfi Coast, Italy
+          </p>
+          <p class="showcase__price">$14,800,000</p>
+          <p class="showcase__desc">
+            Perched above turquoise Mediterranean waters, this expansive coastal sanctuary unites teak sun decks, a panoramic infinity pool, and private cliffside coves.
+          </p>
+          <dl class="showcase__specs">
+            <div>
+              <dt>Bedrooms</dt>
+              <dd>7 Suites</dd>
+            </div>
+            <div>
+              <dt>Bathrooms</dt>
+              <dd>8 Baths</dd>
+            </div>
+            <div>
+              <dt>Interior Area</dt>
+              <dd>10,200 sq ft</dd>
+            </div>
+            <div>
+              <dt>Plot Size</dt>
+              <dd>1.8 Acres</dd>
+            </div>
+          </dl>
+          <button type="button" class="btn btn--gold view-details-btn" data-property="villa-thalassa">
+            <span>Explore Property</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 09 — TESTIMONIALS
+         ===================================================================== -->
+    <section class="section section--dark testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header testimonials__header">
+          <div>
+            <span class="section-eyebrow gs-fade-up">Client Perspectives</span>
+            <h2 class="section-title gs-fade-up">Voices of Trust &amp; Distinction</h2>
+          </div>
+
+          <div class="slider-controls gs-fade-up">
+            <button type="button" class="slider-btn" id="testimonial-prev" aria-label="Previous testimonial">
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="slider-btn" id="testimonial-next" aria-label="Next testimonial">
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonial-slider" id="testimonial-slider" aria-roledescription="carousel" aria-label="Client Testimonials">
+          <article class="testimonial-slide active" data-index="0">
+            <div class="testimonial-card">
+              <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                &ldquo;Aurelia Estates understood our architectural criteria immediately. Rather than flooding us with listings, they arranged three private viewings—one of which became our family home overlooking Lake Como.&rdquo;
+              </blockquote>
+              <div class="testimonial-card__author">
+                <img src="assets/images/client-1.jpg" alt="Portrait of Elena Rostova" class="testimonial-card__avatar" loading="lazy">
+                <div>
+                  <h3 class="testimonial-card__name">Elena Rostova</h3>
+                  <p class="testimonial-card__role">Founder, Atelier Nord Gallery</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-slide" data-index="1" aria-hidden="true">
+            <div class="testimonial-card">
+              <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                &ldquo;Their valuation precision and off-market reach allowed us to acquire a landmark Zürich commercial building seamlessly. Every legal and structural milestone was handled with quiet excellence.&rdquo;
+              </blockquote>
+              <div class="testimonial-card__author">
+                <img src="assets/images/client-2.jpg" alt="Portrait of Henrik Lindqvist" class="testimonial-card__avatar">
+                <div>
+                  <h3 class="testimonial-card__name">Henrik Lindqvist</h3>
+                  <p class="testimonial-card__role">Managing Partner, NordVest Capital</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-slide" data-index="2" aria-hidden="true">
+            <div class="testimonial-card">
+              <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                &ldquo;From staging our Knightsbridge residence to vetting international buyers, Aurelia delivered a record sale in six weeks without a single public listing. Discretion and professionalism at its finest.&rdquo;
+              </blockquote>
+              <div class="testimonial-card__author">
+                <img src="assets/images/client-3.jpg" alt="Portrait of Claire Beaumont" class="testimonial-card__avatar">
+                <div>
+                  <h3 class="testimonial-card__name">Claire Beaumont</h3>
+                  <p class="testimonial-card__role">Private Collector &amp; Philanthropist</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="slider-dots" id="testimonial-dots" role="tablist" aria-label="Choose testimonial slide">
+          <button type="button" class="slider-dot active" data-slide="0" aria-label="View testimonial 1" aria-selected="true"></button>
+          <button type="button" class="slider-dot" data-slide="1" aria-label="View testimonial 2" aria-selected="false"></button>
+          <button type="button" class="slider-dot" data-slide="2" aria-label="View testimonial 3" aria-selected="false"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 10 — CONSULTATION PLANS
+         ===================================================================== -->
+    <section class="section section--light plans" id="consultation-plans">
+      <div class="container">
+        <div class="section-header section-header--centered">
+          <span class="section-eyebrow gs-fade-up">Advisory Tiers</span>
+          <h2 class="section-title section-title--dark gs-fade-up">Consultation Packages</h2>
+          <p class="section-subtitle section-subtitle--dark gs-fade-up">
+            Transparent advisory engagements tailored to private buyers, estate sellers, and institutional real estate investors.
+          </p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card gs-fade-up">
+            <div class="plan-card__header">
+              <span class="plan-card__tier">Essential</span>
+              <h3 class="plan-card__title">Basic Consultation</h3>
+              <p class="plan-card__price">Complimentary <small>Initial Session</small></p>
+            </div>
+            <ul class="plan-card__features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> 60-minute private discovery briefing</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Curated shortlist of matching residences</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Neighborhood pricing benchmark overview</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Viewing itinerary coordination</li>
+            </ul>
+            <button type="button" class="btn btn--outline-dark btn--full select-plan-btn" data-plan="Basic Consultation">
+              Request Basic Session
+            </button>
+          </article>
+
+          <article class="plan-card plan-card--featured gs-fade-up">
+            <div class="plan-card__ribbon">Most Selected</div>
+            <div class="plan-card__header">
+              <span class="plan-card__tier">Bespoke</span>
+              <h3 class="plan-card__title">Premium Consultation</h3>
+              <p class="plan-card__price">$2,500 <small>Credited at Closing</small></p>
+            </div>
+            <ul class="plan-card__features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Priority access to off-market residences</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Independent architectural &amp; structural audit</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Comparative valuation &amp; negotiation strategy</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Legal, tax &amp; relocation partner introductions</li>
+            </ul>
+            <button type="button" class="btn btn--gold btn--full select-plan-btn" data-plan="Premium Consultation">
+              Select Premium Advisory
+            </button>
+          </article>
+
+          <article class="plan-card gs-fade-up">
+            <div class="plan-card__header">
+              <span class="plan-card__tier">Institutional</span>
+              <h3 class="plan-card__title">Investment Advisory</h3>
+              <p class="plan-card__price">Custom Retainer <small>Portfolio Mandate</small></p>
+            </div>
+            <ul class="plan-card__features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Multi-market yield &amp; cap-rate modeling</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Commercial &amp; trophy asset acquisition</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Development feasibility &amp; zoning diligence</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Dedicated asset management oversight</li>
+            </ul>
+            <button type="button" class="btn btn--outline-dark btn--full select-plan-btn" data-plan="Investment Advisory">
+              Inquire About Mandate
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 11 — FAQ
+         ===================================================================== -->
+    <section class="section section--beige faq" id="faq">
+      <div class="container faq__container">
+        <div class="faq__intro">
+          <span class="section-eyebrow gs-fade-up">Clarity &amp; Guidance</span>
+          <h2 class="section-title section-title--dark gs-fade-up">Frequently Asked Questions</h2>
+          <p class="section-subtitle section-subtitle--dark gs-fade-up">
+            Essential answers on acquisitions, private sales, leasing, investment structuring, and legal documentation.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item active">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+              <span>How do I gain access to off-market and private pocket listings?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel__inner">
+                <p>Roughly 35% of our residential and commercial mandates are transacted privately without public portal syndication. Registering your acquisition criteria through a Basic or Premium Consultation gives you direct early briefings on unlisted properties.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+              <span>What is included when selling a luxury residence with Aurelia Estates?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <div class="faq-panel__inner">
+                <p>Every representation includes architectural photography and film direction, curated staging counsel, independent valuation modeling, bespoke print dossiers, and targeted introductions to vetted international buyers and family offices.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+              <span>Do you arrange seasonal villas and long-term executive rentals?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <div class="faq-panel__inner">
+                <p>Yes. Our Rental Services division curates both seasonal Mediterranean estates and long-term diplomatic or executive residences in major financial hubs, complete with tailored lease agreements and optional concierge management.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+              <span>How do you evaluate cross-border real estate investments?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <div class="faq-panel__inner">
+                <p>Our Investment Advisory team models net rental yields, capital appreciation corridors, currency exposure, and municipal development pipelines, providing institutional-grade underwriting before any capital is committed.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+              <span>Who handles legal documentation, title diligence, and cross-border closing?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <div class="faq-panel__inner">
+                <p>We coordinate directly with your appointed legal counsel or introduce vetted local notaries, real estate attorneys, and cross-border tax specialists to verify title clarity, heritage covenants, and escrow compliance.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+              <span>Can we schedule virtual architectural walkthroughs before traveling?</span>
+              <i class="fa-solid fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <div class="faq-panel__inner">
+                <p>Absolutely. A senior advisor can host a live high-definition walkthrough from the residence, reviewing floor plans, sunlight orientation, surrounding plots, and engineering specifications prior to your in-person arrival.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 12 — CONTACT SECTION
+         ===================================================================== -->
+    <section class="section section--dark contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <span class="section-eyebrow gs-fade-up">Private Inquiries</span>
+          <h2 class="section-title gs-fade-up">Connect With an Advisor</h2>
+          <p class="contact__lead gs-fade-up">
+            Whether acquiring a coastal sanctuary, divesting a flagship asset, or requesting a private valuation, our senior advisors respond with complete discretion.
+          </p>
+
+          <div class="contact-details gs-fade-up">
+            <div class="contact-detail">
+              <div class="contact-detail__icon"><i class="fa-regular fa-clock" aria-hidden="true"></i></div>
+              <div>
+                <h3 class="contact-detail__label">Advisory Hours</h3>
+                <p class="contact-detail__value">Monday – Saturday, 09:00 – 19:00</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail__icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+              <div>
+                <h3 class="contact-detail__label">Private Offices</h3>
+                <p class="contact-detail__value">Regional desk details configured upon agency onboarding</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail__icon"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+              <div>
+                <h3 class="contact-detail__label">Project Repository</h3>
+                <p class="contact-detail__value">
+                  <a href="https://github.com/RashidAyub/REAL-ESTATE-AGENCY-" target="_blank" rel="noopener noreferrer">
+                    github.com/RashidAyub/REAL-ESTATE-AGENCY-
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <p class="contact-note gs-fade-up">
+            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+            Static frontend showcase: form submissions are validated client-side and previewed locally without external server transmission.
+          </p>
+        </div>
+
+        <form class="contact-form gs-fade-up" id="contact-form" novalidate aria-label="Property Consultation Inquiry Form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Full Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact-name" name="name" class="form-control" placeholder="e.g. Julian Mercer" autocomplete="name" required>
+              <span class="form-error" id="error-name" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="contact-email" name="email" class="form-control" placeholder="name@example.com" autocomplete="email" required>
+              <span class="form-error" id="error-email" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-phone" class="form-label">Phone Number <span aria-hidden="true">*</span></label>
+              <input type="tel" id="contact-phone" name="phone" class="form-control" placeholder="+1 555 234 5678" autocomplete="tel" required>
+              <span class="form-error" id="error-phone" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject" class="form-label">Subject <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact-subject" name="subject" class="form-control" placeholder="Private Viewing / Valuation Inquiry" required>
+              <span class="form-error" id="error-subject" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message" class="form-label">Message <span aria-hidden="true">*</span></label>
+            <textarea id="contact-message" name="message" rows="5" class="form-control" placeholder="Share your preferred locations, architectural style, timeline, or property details..." required></textarea>
+            <span class="form-error" id="error-message" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn--gold btn--full" id="contact-submit">
+            <span>Submit Inquiry</span>
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+          </button>
+
+          <div class="form-feedback hidden" id="contact-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       SECTION 13 — FOOTER
+       ===================================================================== -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid gs-footer-reveal">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo">
+            <img src="assets/icons/brand-mark.svg" alt="" width="34" height="34" class="brand-logo__icon">
+            <span class="brand-logo__text">
+              <span class="brand-logo__name">Aurelia</span>
+              <span class="brand-logo__sub">Estates</span>
+            </span>
+          </a>
+          <p class="footer-brand__desc">
+            Curating architectural residences, coastal villas, and institutional estates with discretion, editorial rigor, and bespoke advisory.
+          </p>
+          <div class="footer-socials" aria-label="Configured Project Links">
+            <a href="https://github.com/RashidAyub/REAL-ESTATE-AGENCY-" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Repository">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Private Advisory Contact">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+            </a>
+            <a href="#properties" class="social-link" aria-label="Explore Portfolio">
+              <i class="fa-regular fa-building" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__title">Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Agency</a></li>
+            <li><a href="#properties">Featured Properties</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__title">Property Categories</h3>
+          <ul class="footer-links">
+            <li><a href="#properties" data-category-jump="Villas">Luxury Villas</a></li>
+            <li><a href="#properties" data-category-jump="Apartments">Skyline Apartments</a></li>
+            <li><a href="#properties" data-category-jump="Houses">Architectural Houses</a></li>
+            <li><a href="#properties" data-category-jump="Commercial">Commercial Assets</a></li>
+            <li><a href="#showcase">Signature Showcase</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-newsletter">
+          <h3 class="footer-col__title">Architectural Dispatch</h3>
+          <p class="footer-newsletter__text">
+            Receive quarterly market dossiers and private architectural releases.
+          </p>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address for Architectural Dispatch</label>
+            <input type="email" id="newsletter-email" name="newsletter-email" class="newsletter-form__input" placeholder="Enter your email" required>
+            <button type="submit" class="newsletter-form__btn" aria-label="Subscribe to newsletter">
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </form>
+          <p class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          &copy; <span id="current-year">2026</span> Aurelia Estates. Luxury Real Estate Showcase.
+        </p>
+        <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODALS: PROPERTY DETAILS, FAVORITES DRAWER & AGENCY DOSSIER
+       ===================================================================== -->
+  <div class="modal" id="property-modal" role="dialog" aria-modal="true" aria-labelledby="modal-property-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close property details">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="modal__media">
+        <img src="assets/images/hero-villa.jpg" alt="" id="modal-property-img">
+        <span class="modal__badge" id="modal-property-category"></span>
+      </div>
+      <div class="modal__body">
+        <p class="modal__location" id="modal-property-location"></p>
+        <h2 class="modal__title" id="modal-property-title"></h2>
+        <p class="modal__price" id="modal-property-price"></p>
+        <p class="modal__desc" id="modal-property-desc"></p>
+        <ul class="modal__specs" id="modal-property-specs"></ul>
+        <div class="modal__highlights" id="modal-property-highlights"></div>
+        <div class="modal__actions">
+          <button type="button" class="btn btn--gold" id="modal-inquire-btn">Schedule Private Viewing</button>
+          <button type="button" class="btn btn--outline-light" id="modal-favorite-btn">
+            <i class="fa-regular fa-heart" aria-hidden="true"></i>
+            <span>Save Property</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--compact">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close agency dossier">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="modal__body">
+        <span class="section-eyebrow">Agency Dossier</span>
+        <h2 class="modal__title" id="about-modal-title">Architectural Provenance &amp; Private Representation</h2>
+        <p class="modal__desc">
+          Aurelia Estates was established by architects, valuation analysts, and private wealth advisors dedicated to properties of lasting spatial character. Rather than high-volume brokerage, our 25+ senior specialists manage selective mandates across Europe, North America, and the Mediterranean.
+        </p>
+        <ul class="modal__dossier-list">
+          <li><strong>Architectural Vetting:</strong> Every listing is documented for materiality, structural integrity, and daylight orientation.</li>
+          <li><strong>Discreet Network:</strong> Private buyer registry spanning family offices, design collectors, and sovereign advisors.</li>
+          <li><strong>End-to-End Continuity:</strong> Seamless coordination with local legal notaries, structural engineers, and interior ateliers.</li>
+        </ul>
+        <div class="modal__actions">
+          <a href="#contact" class="btn btn--gold" data-close-modal>Arrange a Private Briefing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="favorites-modal" role="dialog" aria-modal="true" aria-labelledby="favorites-modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--compact">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close saved properties">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="modal__body">
+        <span class="section-eyebrow">Saved Shortlist</span>
+        <h2 class="modal__title" id="favorites-modal-title">Your Favorite Residences</h2>
+        <div class="favorites-list" id="favorites-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <!-- GSAP & ScrollTrigger (v3.15.1) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+
+  <!-- Lenis Smooth Scroll (v1.3.29) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.29/dist/lenis.min.js" defer></script>
+
+  <!-- Application Scripts -->
+  <script src="js/scroll.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/interactions.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+/* ==========================================================================
+   AURELIA ESTATES — RESPONSIVE BREAKPOINTS
+   1. Large Desktop: 1280px+
+   2. Laptop: 769px – 1279px
+   3. Tablet: 481px – 768px
+   4. Mobile: 0 – 480px
+   ========================================================================== */
+
+/* 1. Large Desktop (1280px+) */
+@media (min-width: 1280px) {
+  .hero__title {
+    font-size: 5.8rem;
+  }
+
+  .properties-grid {
+    gap: 2.25rem;
+  }
+}
+
+/* 2. Laptop (769px – 1279px) */
+@media (max-width: 1279px) and (min-width: 769px) {
+  .container {
+    width: min(100% - 2.5rem, 1140px);
+  }
+
+  .nav-list {
+    gap: 1.25rem;
+  }
+
+  .nav-link {
+    font-size: 0.78rem;
+  }
+
+  .nav-cta {
+    padding: 0.65rem 1rem;
+    font-size: 0.74rem;
+  }
+
+  .hero-search {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem 1.25rem;
+  }
+
+  .hero-search__divider {
+    display: none;
+  }
+
+  .hero-search__submit {
+    grid-column: 1 / -1;
+  }
+
+  .about__experience-badge {
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .properties-grid,
+  .services-grid,
+  .plans-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Shared Tablet & Mobile (<= 768px) */
+@media (max-width: 768px) {
+  :root {
+    --space-2xl: 4.5rem;
+    --header-height: 74px;
+  }
+
+  .primary-nav,
+  .nav-cta,
+  .scroll-indicator {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: flex;
+  }
+
+  .about__grid,
+  .why-us__grid,
+  .faq__container,
+  .contact__grid,
+  .modal__dialog {
+    grid-template-columns: 1fr;
+  }
+
+  .about__experience-badge {
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .why-us__media {
+    order: -1;
+  }
+
+  .why-us__img {
+    aspect-ratio: 16 / 10;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.25rem 1.5rem;
+  }
+
+  .stat-item:not(:last-child)::after {
+    display: none;
+  }
+
+  .modal__media {
+    min-height: 240px;
+    max-height: 280px;
+  }
+}
+
+/* 3. Tablet (481px – 768px) */
+@media (max-width: 768px) and (min-width: 481px) {
+  .container {
+    width: min(100% - 2.25rem, 720px);
+  }
+
+  .hero-search {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .hero-search__divider {
+    display: none;
+  }
+
+  .hero-search__submit {
+    grid-column: 1 / -1;
+  }
+
+  .properties-grid,
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .plans-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 4. Mobile (0 – 480px) */
+@media (max-width: 480px) {
+  :root {
+    --space-2xl: 3.75rem;
+  }
+
+  .container {
+    width: calc(100% - 1.75rem);
+  }
+
+  .hero {
+    padding-top: calc(var(--header-height) + 1.5rem);
+    padding-bottom: 3.25rem;
+  }
+
+  .hero__title {
+    font-size: 2.65rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .hero-search {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+    padding: 1rem;
+  }
+
+  .hero-search__divider {
+    display: none;
+  }
+
+  .hero-search__submit {
+    width: 100%;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+  }
+
+  .about__pillars,
+  .properties-grid,
+  .services-grid,
+  .why-us__list,
+  .plans-grid,
+  .form-row,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__actions .btn,
+  .modal__actions .btn {
+    width: 100%;
+  }
+
+  .about__experience-badge {
+    position: static;
+    margin-top: 1rem;
+    max-width: none;
+  }
+
+  .property-filters {
+    width: 100%;
+  }
+
+  .filter-btn {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 0.55rem 0.85rem;
+    font-size: 0.72rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .showcase__card {
+    padding: 1.5rem;
+  }
+
+  .showcase__specs {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .testimonial-card {
+    padding: 1.5rem;
+  }
+
+  .faq-trigger {
+    padding: 1.15rem 1.2rem;
+    font-size: 1.18rem;
+  }
+
+  .faq-panel__inner p {
+    padding: 0 1.2rem 1.25rem;
+  }
+
+  .contact-form {
+    padding: 1.35rem;
+  }
+
+  .modal__body {
+    padding: 1.5rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

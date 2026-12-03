@@ -1,0 +1,65 @@
+/* ==========================================================================
+   AURELIA ESTATES — ANIMATION UTILITIES & REDUCED-MOTION GUARDS
+   ========================================================================== */
+
+.text-mask {
+  display: block;
+  overflow: hidden;
+}
+
+.gs-hero-line {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.gs-clip-reveal {
+  will-change: clip-path;
+}
+
+.gs-clip-reveal img {
+  will-change: transform;
+}
+
+@keyframes scrollIndicatorMove {
+  0% {
+    transform: translateY(-100%);
+  }
+  50% {
+    transform: translateY(110%);
+  }
+  100% {
+    transform: translateY(240%);
+  }
+}
+
+/* Smooth filter reveal for property cards */
+.property-card.is-filtering-in {
+  animation: cardFadeIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .scroll-indicator__thumb {
+    animation: none;
+  }
+}
